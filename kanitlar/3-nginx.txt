@@ -1,0 +1,8 @@
+===== NGINX DURUMU =====
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-12-14 18:01:24 +03; 37s ago
+ Invocation: 0556a5ac31f34161b8a3dcc37b52e14d
+       Docs: man:nginx(8)
+===== OTOMATIK BASLATMA =====
+enabled
