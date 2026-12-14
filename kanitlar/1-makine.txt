@@ -1,0 +1,12 @@
+===== RAM BILGISI =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       536Mi       7.1Gi       4.1Mi       203Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+===== DISK BILGISI =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.3G  955G   1% /
+===== ISLEMCI CEKIRDEK SAYISI =====
+16
+===== AG ARAYUZLERI VE IP ADRESLERI =====
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             172.22.106.161/20 fe80::215:5dff:fe28:121d/64 
