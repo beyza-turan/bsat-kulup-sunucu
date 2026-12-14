@@ -1,0 +1,4 @@
+===== KULUP KLASORU =====
+drwxrwxr-x 2 beyzatrn kulup 4096 Dec 14 17:53 /srv/kulup
+===== KULUP GRUBU =====
+kulup:x:1001:beyzatrn
